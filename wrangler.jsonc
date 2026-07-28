@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "deoavr",
+  "compatibility_date": "2026-07-11",
+  "routes": [
+    {
+      "pattern": "dev.vr.maqiduo.de5.net",
+      "custom_domain": true
+    }
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "env": {
+    "production": {
+      "name": "vr",
+      "routes": [
+        {
+          "pattern": "vr.maqiduo.de5.net",
+          "custom_domain": true
+        }
+      ]
+    }
+  }
+}
